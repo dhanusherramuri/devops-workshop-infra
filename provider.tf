@@ -2,7 +2,7 @@ terraform {
   required_version = ">= 1.10.0"
 
   backend "s3" {
-    bucket       = "workshop-tfstate-20261204110307-30848-31814"
+    bucket       = "workshop-tfstate-20261204111852-19142-8931"
     key          = "msis/terraform.tfstate"
     region       = "ap-south-1"
     encrypt      = true

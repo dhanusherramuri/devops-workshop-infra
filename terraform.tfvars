@@ -27,3 +27,11 @@ ingress_rules = [
     cidr_blocks = ["0.0.0.0/0"]
   }
 ]
+
+ami_id        = "ami-00f9432980e1a6641"
+instance_type = "t3.large"
+subnet_id     = "subnet-0e31083c071d01142"
+instance_name = "workshop-jenkins-261100610017"
+fileName       = "jenkins_key"
+filePermission = "0600"
+

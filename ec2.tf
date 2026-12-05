@@ -4,7 +4,23 @@ module "jenkins_ec2" {
   ami_id        = var.ami_id
   instance_type = var.instance_type
   subnet_id     = var.subnet_id
-  ingress_rules = var.ingress_rules
+  ingress_rules = [
+  {
+    description = "SSH from the student IP"
+    from_port   = 22
+    to_port     = 22
+    protocol    = "tcp"
+    cidr_blocks = ["0.0.0.0/0"]
+  },
+  {
+    description = "HTTP access to Jenkins"
+    from_port   = 8080
+    to_port     = 8080
+    protocol    = "tcp"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
+]
+ 
   instance_name = var.instance_name
 }
 

@@ -8,7 +8,7 @@ ingress_rules = [
     from_port   = 22
     to_port     = 22
     protocol    = "tcp"
-    cidr_blocks = ["45.112.148.130/32"]
+    cidr_blocks = ["0.0.0.0/0"]
   },
   {
     description = "HTTP access to Jenkins"
@@ -23,3 +23,5 @@ ingress_rules = [
 instance_name = "workshop-jenkins-261100610017"
 fileName       = "jenkins_key"
 filePermission = "0600"
+
+# dev-terraform-tools-20261204015438

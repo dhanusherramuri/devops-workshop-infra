@@ -111,3 +111,12 @@ variable "tags" {
   default     = {}
   nullable    = false
 }
+
+variable "instance_name"{
+  description = "Name tag for the jenkins EC2 instance."
+
+  type = string
+
+  default = "workshop-jenkins-261100610017"
+}
+
